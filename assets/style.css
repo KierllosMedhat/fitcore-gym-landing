@@ -1,0 +1,346 @@
+body {
+	margin: 0;
+	font-family: "Inter", sans-serif;
+	font-size: larger;
+	line-height: normal;
+	color: black;
+}
+
+h1 {
+	font-size: 73px;
+}
+
+h2 {
+	font-size: 40px;
+}
+
+h3 {
+	font-size: 38px;
+}
+
+h4 {
+	font-size: 22px;
+	font-weight: 500;
+}
+
+p, blockquote {
+	color: dimgray;
+}
+
+span,
+a {
+	display: inline-block;
+}
+
+img {
+	max-width: 100%;
+	display: inline-block;
+}
+
+.hero {
+	margin: 0 auto;
+	padding: 20px;
+	min-width: fit-content;
+	max-width: max-content;
+}
+
+.hero__info {
+	float: left;
+	max-width: 60%;
+}
+
+.hero__info h1 {
+	margin-top: 0;
+}
+
+.hero__image {
+	padding-top: 50px;
+}
+
+.hero__image img {
+	float: right;
+	border-radius: 20px;
+	width: 400px;
+}
+
+.clear-fix {
+	clear: both;
+}
+
+.actions span {
+	border-radius: 10px;
+	padding: 20px 30px;
+	margin: 10px 5px;
+}
+
+.btn-black {
+	background-color: black;
+	color: white;
+}
+
+.btn-white {
+	border-color: gray;
+	border-style: solid;
+}
+
+.why-choose-us {
+	width: fit-content;
+	max-width: 85%;
+	margin: 0 auto;
+}
+
+.why-choose-us__head {
+	margin: 0 auto;
+	text-align: center;
+}
+
+.why-choose-us__items {
+	text-align: center;
+	height: 100%;
+}
+
+.item1,
+.item2,
+.item3 {
+	float: left;
+	max-width: 25%;
+	border-radius: 20px;
+	margin: 0 1%;
+}
+
+.item1 {
+	background-color: lightblue;
+	padding: 30px;
+}
+
+.item2 {
+	background-color: mediumaquamarine;
+	padding: 30px;
+}
+
+.item3 {
+	background-color: plum;
+	padding: 30px;
+	margin-right: 0;
+}
+
+.item1__logo {
+	width: 30px;
+	height: 30px;
+	background-color: white;
+	border: 20px;
+	border-style: solid;
+	border-color: blue;
+	border-radius: 10px;
+	margin: 30px auto;
+}
+
+.item2__logo {
+	width: 30px;
+	height: 30px;
+	background-color: white;
+	border: 20px;
+	border-style: solid;
+	border-color: teal;
+	border-radius: 20px;
+	margin: 30px auto;
+}
+
+.item3__logo {
+	width: 35px;
+	height: 35px;
+	background-color: white;
+	border: 20px;
+	border-style: solid;
+	border-color: purple;
+	border-radius: 10px;
+	margin: 30px auto;
+}
+
+.why-choose-us__info {
+	margin-top: 60px;
+}
+
+.why-choose-us__info img {
+	float: left;
+	max-width: 49%;
+	min-width: 400px;
+	margin-top: 50px;
+	border-radius: 10px;
+}
+
+.info {
+	float: right;
+	width: 49%;
+}
+
+.info__group {
+	border: 0;
+	border-left: 5px;
+	border-style: solid;
+	border-color: black;
+	padding-left: 20px;
+}
+
+.info__group h4 {
+	margin-bottom: 0;
+}
+
+.clear-fix {
+	clear: both;
+}
+
+.testimonials {
+	margin: 80px auto;
+	text-align: center;
+	background-color:whitesmoke;
+	padding: 30px;
+}
+
+.testimonials__head {
+	text-align: center;
+}
+
+.testimonials__members {
+	max-width: 80%;
+	margin: 0 auto;
+}
+
+.member {
+	width: 31%;
+	float: left;
+	background-color:mintcream ;
+	text-align: center;
+	border-radius: 20px;
+	border: 1px;
+	border-style: solid;
+	border-color: lightgrey;
+	margin: 1%;
+}
+
+.member__image {
+	width: 70px;
+	max-width: 50%;
+	border-radius: 70px;
+	display: inline-block;
+}
+
+.member__image img {
+	border-radius: 35px;
+}
+
+.member__achivement {
+	width: 50%;
+	display: inline-block;
+}
+
+.stats {
+	background-color:mintcream ;
+	text-align: center;
+	padding: 20px;
+	border-radius: 20px;
+	border: 1px;
+	border-style: solid;
+	border-color: lightgrey;
+	margin: 10px;
+}
+
+.stats__item {
+	display: inline-block;
+	width: 20%;
+	margin: 2%;
+}
+
+.membership-form__heading {
+	text-align: center;
+}
+
+.membership-form {
+	background-color: whitesmoke;
+	width: 60%;
+	margin: auto;
+	padding: 30px;
+}
+
+.membership-form input, label, button, select, textarea{
+	display: block;
+	width: max-content;
+	margin: 30px;
+	font-size: larger;
+}
+
+.membership-form input, textarea, select {
+	width: 90%;
+	height: 50px;
+	padding: 0 20px;
+	background-color: whitesmoke;
+	border: 1px;
+	border-style: solid;
+	border-color: lightgray;
+	border-radius: 10px;
+}
+
+.membership-form .first-name {
+	float: left;
+	width: 45%;
+	margin-right: 10px;
+}
+
+.membership-form .last-name {
+	float: left;
+	width: 50%;
+
+}
+
+.membership-form textarea {
+	height: 100px;
+}
+
+.membership-form button {
+	text-align: center;
+	color: white;
+	width: 90%;
+	margin: auto;
+	height: 50px;
+	padding: 0 20px;
+	background-color: black;
+	border: 1px;
+	border-style: solid;
+	border-radius: 10px;
+}
+
+.membership-form p {
+	text-align: center;
+	font-size: small;
+}
+
+.footer {
+	padding: 70px 200px;
+	background-color:rgb(11, 29, 44);
+	color: white;
+}
+
+.about-us {
+	float: left;
+	width: 40%;
+	padding: 10px;
+}
+
+.contact-info, .quick-links {
+	float: left;
+	width: 25%;
+	padding: 10px 0;
+}
+
+.quick-links span {
+	display: block;
+	margin: 20px 0;
+}
+
+.contact-info p, h4 {
+	margin: 20px auto;
+}
+
+.copyright {
+	text-align: center;
+}
